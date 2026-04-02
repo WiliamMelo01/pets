@@ -1,0 +1,67 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f0f0f0;
+}
+
+header {
+  background: #4CAF50;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+section {
+  padding: 20px;
+}
+
+.pets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.pet {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  width: 200px;
+  text-align: center;
+}
+
+.pet img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* LOGIN MIXURUCA 😄 */
+.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+}
+
+.login-box input,
+.login-box select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+button {
+  padding: 8px;
+  cursor: pointer;
+  background: #4CAF50;
+  color: white;
+  border: none;
+}
